@@ -2,7 +2,10 @@ Okay since now you know Some Very Basic Fundamental Stuff The General Goal is to
 Higher Number is Better Performing Video.
 
 Some Common Traps People Fall Over
-Low Views: Look at your Impressions, Make that Number Bigger
+Low Views: Look at your Impressions.
+Low Watch Time: Check your Watch Time Graph and see where it is Spiking Down Change those
+Low Impressions: Change your Thumbnails and Title.
+
 Low Watch-Time High Views: 
-1. Check Engagement All the way in the Bottom. Find the Downs of the Video and Change that, 
-2. 
+1. Check your Watch Time Graph and see where it is spiking down Change that part of the video.
+2. Your Thumbnails are too Clickbait Change them. Check Your Impressions under Reach to Confirm it.
