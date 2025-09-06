@@ -2,8 +2,9 @@ Okay since now you know Some Very Basic Fundamental Stuff The General Goal is to
 Higher Number is Better Performing Video.
 
 Some Common Traps People Fall Over
-Low Views: Look at your Impressions.
-Low Watch Time: Check your Watch Time Graph and see where it is Spiking Down Change those
+
+Low Views: Look at your Impressions.  
+Low Watch Time: Check your Watch Time Graph and see where it is Spiking Down Change those  
 Low Impressions: Change your Thumbnails and Title.
 
 Low Watch-Time High Views: 
