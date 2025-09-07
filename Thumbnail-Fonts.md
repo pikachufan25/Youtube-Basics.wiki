@@ -1,7 +1,7 @@
 Some General Guidelines for fonts
 Right now the Meta is -Same Height Fonts- + Serious (Slick) or Cute (Bubble) Fonts.
 
-This is what they Usually have: For a Serious Look
+This is what they Usually have: For a Serious Look  
 -BIGGER TEXT-
 Font: Outfit - Bold  
 Stroke - Outline 2px  
