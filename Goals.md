@@ -3,7 +3,7 @@ Higher Number is Better Performing Video.
 
 Some Common Traps People Fall Over
 
-Low Views: Look at your Impressions.  
+Low Views: Look at your Impressions and improve that.  
 Low Watch Time: Check your Watch Time Graph and see where it is Spiking Down Change those  
 Low Impressions: Change your Thumbnails and Title.
 
