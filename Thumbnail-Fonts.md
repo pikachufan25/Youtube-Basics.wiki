@@ -7,7 +7,7 @@ Font: Outfit - Bold
 Stroke - Outline 2px  
 Size - 150px  
 
--SMALLER TEXT-
+-SMALLER TEXT-  
 Font: Overpass - Bold  
 Stroke - Outline 2px  
 Size - 72px  
