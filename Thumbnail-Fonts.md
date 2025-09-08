@@ -20,8 +20,16 @@ Stroke - Outline 2px
 Size - 500px
 
 
+Color Guidelines:
+Around 80% To 90% Saturation and Brightness. 
+i Tend to go 80% so it Mixes well with the Background.
 
-Rule of Thumb for Colors:  
-Usually go Around 80% To 90% Saturation and Brightness.  
+This Gray is 80% Brightness: #cccccc
+This Red is 80% Brightness and Saturation: #cc2929
+This Yellow is 90% Brightness and Saturation: #e6e617
+
+if the Color Looks Dark/Muddy i whould Recommend Goin for 90% Like with Yellow.
+For most Colors 80% is good Enough.
+Darker Colors i have not made a Standard for them. like Brown or Dark Blue.
 
 
