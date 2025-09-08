@@ -1,7 +1,7 @@
 Some General Guidelines for fonts  
 Right now the Meta is -Same Height Fonts- + Serious (Slick) or Cute (Bubble) Fonts.  
 
-     - Making Font -
+     * Making Font *
 Making Uppercase Font Standard.
 * Grab The Biggest Font Size you want.  
 * Divide it by 4 Equal Part.  
