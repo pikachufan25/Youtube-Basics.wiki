@@ -1,3 +1,4 @@
+# Tip
 How Many Viewers has Seen Your Thumbnail and or Read Title Inside of YouTube no External Links.
 
 To Optimize this Metric, you need to have
