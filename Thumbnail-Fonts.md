@@ -10,28 +10,28 @@ Using Lowercase? We got that Cover.
 
 # Example Process
 ### Uppercase Font (Biggest)  
-Font: Overpass - Bold  
-Stroke - Outline 2px  
-Size - 300px 
+**Font**: Overpass - Bold  
+**Stroke**: Outline 2px  
+**Size**: 300px 
 
 ### Lowercase Font (Biggest)  
-Font: Overpass - Bold  
-Stroke - Outline 2px  
-Size - 190px
+**Font**: Overpass - Bold  
+**Stroke**: Outline 2px  
+**Size**: 190px
 
-Software i use Photopea
+**Software**: Photopea
 
 
-Color Guidelines:
-Around 80% To 90% Saturation and Brightness. 
+# Color Guidelines
+Around 80% To 90% Saturation and Brightness.   
 i Tend to go 80% so it Mixes well with the Background.
 
-This Gray is 80% Brightness: #cccccc
-This Red is 80% Brightness and Saturation: #cc2929
-This Yellow is 90% Brightness and Saturation: #e6e617
+### Color Example
+This Gray is 80% Brightness: #cccccc  
+This Red is 80% Brightness and Saturation: #cc2929  
+This Yellow is 90% Brightness and Saturation: #e6e617  
 
-if the Color Looks Dark/Muddy i whould Recommend Goin for 90% Like with Yellow.
-For most Colors 80% is good Enough.
-Darker Colors i have not made a Standard for them. like Brown or Dark Blue.
+if the Color Looks Dark/Muddy i whould Recommend Goin for 90% Like with Yellow.   
+Darker Colors i have not made a Standard for them. like Brown or Dark Blue.  
 
 
