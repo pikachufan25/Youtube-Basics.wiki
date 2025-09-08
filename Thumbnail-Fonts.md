@@ -6,13 +6,20 @@ Making Uppercase Font Standard.
 * Letter Height Should be 10 Pixels Apart. (From Font A Bottom From B Top).
 
 Using Lowercase? We got that Cover.  
-* 50% to 75% of your Font Size
+* 50% to 75% of your Font Size.
 
 # Example Process
-### Uppercase Font (Biggest)
-Font: Overpass - Bold
-Stroke - Outline 2px
-Size - 500px##
+### Uppercase Font (Biggest)  
+Font: Overpass - Bold  
+Stroke - Outline 2px  
+Size - 300px 
+
+### Lowercase Font (Biggest)  
+Font: Overpass - Bold  
+Stroke - Outline 2px  
+Size - 190px
+
+Software i use Photopea
 
 
 Color Guidelines:
